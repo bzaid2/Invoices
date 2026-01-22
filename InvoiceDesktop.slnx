@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Dependencias/">
+    <Project Path="Invoice.Entities/Invoice.Entities.csproj" />
+    <Project Path="Invoice.Plugins/Invoice.Plugins.csproj" />
+    <Project Path="Invoice.Repositories/Invoice.Repositories.csproj" />
+    <Project Path="Invoice.Validator/Invoice.Validator.csproj" />
+    <Project Path="Invoices.Services/Invoices.Services.csproj" />
+  </Folder>
+  <Project Path="InvoiceApi/InvoiceApi.csproj" />
+  <Project Path="InvoiceDesktop/InvoiceDesktop.csproj" />
+</Solution>

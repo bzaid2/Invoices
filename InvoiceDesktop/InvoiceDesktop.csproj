@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.12.0" />
+    <PackageReference Include="MaterialDesignThemes" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Invoice.Entities\Invoice.Entities.csproj" />
+    <ProjectReference Include="..\Invoice.Plugins\Invoice.Plugins.csproj" />
+    <ProjectReference Include="..\Invoice.Repositories\Invoice.Repositories.csproj" />
+    <ProjectReference Include="..\Invoice.Validator\Invoice.Validator.csproj" />
+    <ProjectReference Include="..\Invoices.Services\Invoices.Services.csproj" />
+  </ItemGroup>
+
+</Project>
